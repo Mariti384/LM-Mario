@@ -1,0 +1,35 @@
+@charset "utf-8";
+
+* { font-family: Verdana; }
+
+/*Enlace*/
+a:link {
+    color: #C00;
+}
+
+/*Enlace visitdo*/
+a:visited {
+    color: green;
+}
+
+/*Enlace con el ratón encima*/
+a:hover {
+    background-color: red;
+    color: #FFF;
+    text-decoration: none;
+}
+
+/*Enlace activo*/
+a:active {
+    color: blue;
+}
+
+h1 {
+    color: blue;
+    font-size: 20px;
+    text-align: center;
+}
+
+li {
+    font-size: 15px;
+}
