@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Sombras textos CSS</title>
+        <style>
+		/* no borrar */
+			@font-face {
+				font-family: 'fira';
+				src: url('fonts/FiraSansOT-Light.otf') format('truetype');
+			}
+			p { 
+				font-size: 2em; 
+				margin: 1em; 
+				padding: 0 5px; 
+				}
+			h1{
+				font-family: fira;
+				font-size: 36px;
+				margin-left: 2em;
+				margin-bottom: 1em; 
+				color: blue;
+			}
+			p:nth-child(1) { 
+				color: green;
+				text-shadow: 4px 2px gray;
+			}
+			p:nth-child(2) { 
+				text-shadow: 5px 3px 3px black, -2px -2px 7px red;
+			}
+        </style>
+    </head>
+    <body>
+		<h1>Diferentes tipos de sombras</h1>
+		<main>
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>
+			<p>Las sombras de texto fueron definidas en 1997</p>		
+		</main>
+    </body>
+</html>
