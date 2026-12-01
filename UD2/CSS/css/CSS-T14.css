@@ -1,0 +1,63 @@
+@charset "utf-8";
+
+body {
+  font-family: Verdana;
+}
+
+h3 {
+  text-align: center;
+}
+
+.importante {
+  border-style: solid;
+  border-color: #e91e63;
+  border-radius: 10px;
+  background-color: antiquewhite;
+  margin: 0 auto;
+  width: 50%;
+  text-align: left;
+  padding-left: 70px;
+  margin-bottom: 30px;
+}
+
+.importante h3 {
+  color: #e91e63;
+}
+
+.enlaces {
+  border-style: solid;
+  border-color: #607d8b;
+  border-radius: 10px;
+  background-color: antiquewhite;
+  margin: 0 auto;
+  width: 60%;
+  padding-left: 70px;
+  margin-bottom: 30px;
+}
+
+.enlaces h3 {
+  color: #607d8b;
+}
+
+em {
+  color: purple;
+  font-style: normal;
+  font-weight: bold;
+}
+
+.recuerda {
+  border-style: solid;
+  border-color: #03a9f4;
+  border-radius: 10px;
+  background-color: antiquewhite;
+  margin: 0 auto;
+  width: 70%;
+  padding-left: 10px;
+  padding-right: 50px;
+  margin-bottom: 30px;
+  text-align: justify;
+}
+
+.recuerda h3 {
+  color: #03a9f4;
+}
